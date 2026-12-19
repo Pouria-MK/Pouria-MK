@@ -6,9 +6,9 @@ My interests include **process systems engineering, process control, optimizatio
 
 ## Background
 
-- **MSc Chemical Process Engineering** — Tarbiat Modares University (in progress)
-- **BSc Chemical Engineering, minor in Chemistry** — Sharif University of Technology
-- **Industry experience** — Former R&D Process Engineer at PANTAN Co.
+- **MSc Chemical Process Engineering** | Tarbiat Modares University (in progress)
+- **BSc Chemical Engineering, minor in Chemistry** | Sharif University of Technology
+- **Industry experience** | Former R&D Process Engineer at PANTAN Co.
 
 ## Selected projects
 
